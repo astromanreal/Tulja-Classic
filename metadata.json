@@ -1,0 +1,6 @@
+{
+  "name": "Tulja Classic",
+  "description": "Family dining restaurant in Goa serving authentic Goan seafood, Indian mains, tandoor specialties, and aromatic biryanis. View our menu, gallery, reviews, and reserve a table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
